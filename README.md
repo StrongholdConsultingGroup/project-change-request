@@ -1,5 +1,7 @@
 # Project Change Request (Excel)
 
+**Current version:** 1.1 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 Raise, describe, print and decide every change to a project's scope, cost or schedule, with the approved budget and approved milestone dates always up to date.
 
 A free tool from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. No macros, any industry, licensed under CC BY 4.0.
@@ -44,3 +46,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 |---|---|---|
 | 1.0 | December 2026 | First public release |
 | update | December 2026 | Entry cells are now pale green instead of yellow. |
+
+| 1.1 | 2026-12-17 | Entry cells are pale green instead of yellow. New VERSION section on the ReadMe. |
